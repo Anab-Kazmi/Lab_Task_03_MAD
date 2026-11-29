@@ -1,5 +1,4 @@
-# MyFirstApp – Lab 03
-## Student Registration Form
+# Student Registration Form – Lab 03
 
 A Student Registration Form built with **Kotlin, Jetpack Compose, and Material 3** as part of the Mobile Application Development Lab.
 
